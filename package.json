@@ -1,0 +1,23 @@
+{
+	"name": "arcade-api",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Battleship API for Cheney Gong's Arcade: accounts, sessions, games, and server-authoritative shot resolution.",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js",
+		"dev": "node --watch --env-file=.env server.js",
+		"test": "node --test"
+	},
+	"dependencies": {
+		"@hono/node-server": "^2.1.11",
+		"@nefelibataaaaa/arcade-core": "^1.2.0",
+		"bcryptjs": "^3.0.3",
+		"hono": "^4.13.23",
+		"mongodb": "^7.9.1"
+	},
+	"engines": {
+		"node": ">=22"
+	}
+}
